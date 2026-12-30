@@ -1,0 +1,20 @@
+{
+ "over": 3273,
+ "raw": 1377,
+ "clean": 2223,
+ "clean_false": 0,
+ "groups": 821,
+ "groups_right": 805,
+ "confirmed": 3028,
+ "bad": 4999,
+ "bad_found": 4811,
+ "bad_false": 0,
+ "books": 200,
+ "raw_pct": 42.1,
+ "clean_pct": 67.9,
+ "confirmed_pct": 92.5,
+ "over_per_book": 16.365,
+ "groups_per_book": 4.105,
+ "groups_right_pct": 98.1,
+ "units_pct": 96.2
+}
